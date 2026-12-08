@@ -28,43 +28,21 @@
 
 ## 做过的东西
 
-<div align="center">
-  <a href="https://github.com/ADA-quart/ITDC"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ADA-quart&repo=ITDC&hide_border=true&border_radius=10&bg_color=0d1117&title_color=a371f7&text_color=c9d1d9&icon_color=8e2de2&border_color=30363d">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ADA-quart&repo=ITDC&hide_border=true&border_radius=10&bg_color=ffffff&title_color=4a00e0&text_color=434d58&icon_color=6a11cb&border_color=e4e2e2">
-  <img width="410" alt="ITDC" src="https://github-readme-stats.vercel.app/api/pin/?username=ADA-quart&repo=ITDC&hide_border=true&border_radius=10&bg_color=ffffff&title_color=4a00e0&text_color=434d58&icon_color=6a11cb&border_color=e4e2e2">
-</picture></a>
-  <a href="https://github.com/ADA-quart/ra2yr-commander-ai"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ADA-quart&repo=ra2yr-commander-ai&hide_border=true&border_radius=10&bg_color=0d1117&title_color=a371f7&text_color=c9d1d9&icon_color=8e2de2&border_color=30363d">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ADA-quart&repo=ra2yr-commander-ai&hide_border=true&border_radius=10&bg_color=ffffff&title_color=4a00e0&text_color=434d58&icon_color=6a11cb&border_color=e4e2e2">
-  <img width="410" alt="ra2yr-commander-ai" src="https://github-readme-stats.vercel.app/api/pin/?username=ADA-quart&repo=ra2yr-commander-ai&hide_border=true&border_radius=10&bg_color=ffffff&title_color=4a00e0&text_color=434d58&icon_color=6a11cb&border_color=e4e2e2">
-</picture></a>
-  <br/>
-  <a href="https://github.com/ADA-quart/yolo26-neural-scope"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ADA-quart&repo=yolo26-neural-scope&hide_border=true&border_radius=10&bg_color=0d1117&title_color=a371f7&text_color=c9d1d9&icon_color=8e2de2&border_color=30363d">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ADA-quart&repo=yolo26-neural-scope&hide_border=true&border_radius=10&bg_color=ffffff&title_color=4a00e0&text_color=434d58&icon_color=6a11cb&border_color=e4e2e2">
-  <img width="410" alt="yolo26-neural-scope" src="https://github-readme-stats.vercel.app/api/pin/?username=ADA-quart&repo=yolo26-neural-scope&hide_border=true&border_radius=10&bg_color=ffffff&title_color=4a00e0&text_color=434d58&icon_color=6a11cb&border_color=e4e2e2">
-</picture></a>
-  <a href="https://github.com/ADA-quart/lora-finetune-tutorial"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ADA-quart&repo=lora-finetune-tutorial&hide_border=true&border_radius=10&bg_color=0d1117&title_color=a371f7&text_color=c9d1d9&icon_color=8e2de2&border_color=30363d">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ADA-quart&repo=lora-finetune-tutorial&hide_border=true&border_radius=10&bg_color=ffffff&title_color=4a00e0&text_color=434d58&icon_color=6a11cb&border_color=e4e2e2">
-  <img width="410" alt="lora-finetune-tutorial" src="https://github-readme-stats.vercel.app/api/pin/?username=ADA-quart&repo=lora-finetune-tutorial&hide_border=true&border_radius=10&bg_color=ffffff&title_color=4a00e0&text_color=434d58&icon_color=6a11cb&border_color=e4e2e2">
-</picture></a>
-</div>
+| 项目 | 说明 |
+| :--- | :--- |
+| **[ITDC](https://github.com/ADA-quart/ITDC)**<br/><img src="https://img.shields.io/github/stars/ADA-quart/ITDC?style=flat-square&label=stars" alt="stars"/> <img src="https://img.shields.io/github/languages/top/ADA-quart/ITDC?style=flat-square" alt="language"/> <img src="https://img.shields.io/github/last-commit/ADA-quart/ITDC?style=flat-square&label=last%20commit" alt="last commit"/> | 智能待办课表：课表导入、上课提醒、四象限待办，智能排程可接入 DeepSeek / OpenAI / Ollama（Android + Web） |
+| **[ra2yr-commander-ai](https://github.com/ADA-quart/ra2yr-commander-ai)**<br/><img src="https://img.shields.io/github/stars/ADA-quart/ra2yr-commander-ai?style=flat-square&label=stars" alt="stars"/> <img src="https://img.shields.io/github/languages/top/ADA-quart/ra2yr-commander-ai?style=flat-square" alt="language"/> <img src="https://img.shields.io/github/last-commit/ADA-quart/ra2yr-commander-ai?style=flat-square&label=last%20commit" alt="last commit"/> | 红警 2 / 尤里复仇引擎的指挥官 AI：公平观察与遮罩、规则教师、局域网对局测试（源码存档） |
+| **[yolo26-neural-scope](https://github.com/ADA-quart/yolo26-neural-scope)**<br/><img src="https://img.shields.io/github/stars/ADA-quart/yolo26-neural-scope?style=flat-square&label=stars" alt="stars"/> <img src="https://img.shields.io/github/languages/top/ADA-quart/yolo26-neural-scope?style=flat-square" alt="language"/> <img src="https://img.shields.io/github/last-commit/ADA-quart/yolo26-neural-scope?style=flat-square&label=last%20commit" alt="last commit"/> | YOLO26 神经显微镜：双屏近实时拆解置信度、特征图与卷积，面向 CV 初学者的可解释性教学项目 |
+| **[lora-finetune-tutorial](https://github.com/ADA-quart/lora-finetune-tutorial)**<br/><img src="https://img.shields.io/github/stars/ADA-quart/lora-finetune-tutorial?style=flat-square&label=stars" alt="stars"/> <img src="https://img.shields.io/github/languages/top/ADA-quart/lora-finetune-tutorial?style=flat-square" alt="language"/> <img src="https://img.shields.io/github/last-commit/ADA-quart/lora-finetune-tutorial?style=flat-square&label=last%20commit" alt="last commit"/> | Qwen3.5-4B LoRA 微调实战教程：单卡 16G 从零到部署，含踩坑记录与配套脚本 |
 
 ## 数据
 
 <div align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ADA-quart&show_icons=true&hide_border=true&border_radius=10&rank_icon=github&bg_color=0d1117&title_color=a371f7&text_color=c9d1d9&icon_color=8e2de2&border_color=30363d">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ADA-quart&show_icons=true&hide_border=true&border_radius=10&rank_icon=github&bg_color=ffffff&title_color=4a00e0&text_color=434d58&icon_color=6a11cb&border_color=e4e2e2">
-  <img width="410" alt="stats" src="https://github-readme-stats.vercel.app/api?username=ADA-quart&show_icons=true&hide_border=true&border_radius=10&rank_icon=github&bg_color=ffffff&title_color=4a00e0&text_color=434d58&icon_color=6a11cb&border_color=e4e2e2">
-</picture>
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ADA-quart&hide_border=true&background=0D1117&border=30363D&stroke=30363D&ring=8E2DE2&fire=8E2DE2&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=A371F7&sideLabels=C9D1D9&dates=8B949E">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ADA-quart&hide_border=true&background=FFFFFF&border=E4E2E2&stroke=E4E2E2&ring=6A11CB&fire=6A11CB&currStreakNum=151515&sideNums=151515&currStreakLabel=4A00E0&sideLabels=151515&dates=464646">
-  <img width="410" alt="streak" src="https://streak-stats.demolab.com?user=ADA-quart&hide_border=true&background=FFFFFF&border=E4E2E2&stroke=E4E2E2&ring=6A11CB&fire=6A11CB&currStreakNum=151515&sideNums=151515&currStreakLabel=4A00E0&sideLabels=151515&dates=464646">
-</picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ADA-quart&hide_border=true&background=0D1117&border=30363D&stroke=30363D&ring=8E2DE2&fire=8E2DE2&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=A371F7&sideLabels=C9D1D9&dates=8B949E">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ADA-quart&hide_border=true&background=FFFFFF&border=E4E2E2&stroke=E4E2E2&ring=6A11CB&fire=6A11CB&currStreakNum=151515&sideNums=151515&currStreakLabel=4A00E0&sideLabels=151515&dates=464646">
+    <img src="https://streak-stats.demolab.com?user=ADA-quart&hide_border=true&background=FFFFFF&border=E4E2E2&stroke=E4E2E2&ring=6A11CB&fire=6A11CB&currStreakNum=151515&sideNums=151515&currStreakLabel=4A00E0&sideLabels=151515&dates=464646" alt="streak"/>
+  </picture>
 </div>
 
 ## 这一年
